@@ -13,7 +13,7 @@ Open to **AI Engineering** and **SDE internships** for valuable learning experie
 
 ## 🚀 Projects
 - **DocumentLM**: Turns PDFs into quizzes and Google Forms using Cohere Command-R.
-- **Resume CLI Analyzer**: LLM-powered resume feedback, validated with Zod.
+- **Resume CLI Analyzer**: LLM-powered resume feedback based on job descriptions, validated with Zod with recommended suggestions.
 - **My Chat**: AI chat app that streams responses, saves chat history and provides token usage and estimated costs through a personalised dashboard.
 
 ## 🏆 GitHub Trophies
