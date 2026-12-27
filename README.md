@@ -2,7 +2,10 @@
 
 # 💫 About Me:
 I’m a B. Tech Computer Science student.<br> Learning Artificial Intelligence. <br> Interested in making AI systems reliable, responsive and useful.
-## 🌐 Socials:
+## 📫 Let's connect:
+
+Open to **AI Engineering** and **SDE internships** for valuable learning experience.
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/RidhimaaS) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ridhimaa.sinha@gmail.com) 
 
 # 💻 Tech Stack:
