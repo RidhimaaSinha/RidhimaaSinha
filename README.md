@@ -14,7 +14,7 @@ Open to **AI Engineering** and **SDE internships** for valuable learning experie
 ## 🚀 Projects
 - **DocumentLM**: Turns PDFs into quizzes and Google Forms using Cohere Command-R.
 - **Resume CLI Analyzer**: LLM-powered resume feedback based on job descriptions, validated with Zod with recommended suggestions.
-- **My Chat**: AI chat app that streams responses, saves chat history and provides token usage and estimated costs through a personalised dashboard.
+- **Buddy**: AI chat app that streams responses, saves chat history and provides token usage and estimated costs through a personalised dashboard.
 
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=RidhimaaSinha&theme=radical&no-frame=false&no-bg=true&margin-w=4)
